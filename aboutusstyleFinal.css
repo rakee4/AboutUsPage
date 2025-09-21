@@ -1,0 +1,121 @@
+/* Styles for the About Us section */
+.aboutus{
+    background-color:#0a4988;
+    padding: 50px ;
+    text-align: center;
+}
+
+.mvg{
+    background-color: #FFFDE7;
+    padding: 70px 50px 70px 50px;
+}
+
+.mission,.vision,.goal{
+    color: white;
+    background-color: #0f88b4;
+    width: 200px;
+    height: 240px;
+    padding: 30px 25px 10px 25px;
+    border-radius: 10px;
+    text-align: center;
+    vertical-align: top;
+    border: solid 1px #0a4988;
+    margin: 20px 20px 20px 20px;
+    font-size: 15px;
+}
+.mvg{
+    height: 250px;
+}
+.mission{
+    position: absolute;
+    left: 10%;
+    top: 290px;
+
+}
+.vision{
+    position: absolute;
+    left: 40%;
+    top: 290px;
+}
+.goal{
+    position: absolute;
+    left: 70%;
+    top: 290px;
+
+}
+.meetourteam{
+    background-color: #0a4988;
+    padding: 50px 50px 50px 50px;
+    text-align: center;
+}
+
+.teammembers{
+    background-color: #FFFDE7;
+    padding: 50px 50px 50px 50px;
+}
+
+
+/*font color*/
+p{
+    color: rgb(255, 255, 255);
+}
+
+h1{
+    color:rgb(255, 255, 255)
+}
+
+.h3,.h4,.pa{
+    color:#0f88b4;
+}
+
+.text{
+    color: black;
+    padding: 20px 100px 20px 100px;
+    font-size: 15px;
+}
+
+.andrea,.edsa,.francis,.rocky{
+    font-size: 10px;
+    height: 150px;
+    width: 250px;
+    padding: 130px 25px 10px 25px;
+    border-radius: 10px;
+    text-align: center;
+    vertical-align: top;
+    border: solid 1px #0a4988;
+    margin: 10px;
+    position: relative;
+}
+
+
+.andrea{
+    position: relative;
+    left: 10%;
+    top: 50px;
+}
+
+.edsa{
+    position: relative;
+    left: 50%;
+    bottom: 252px;
+}
+.francis{
+    position:  relative;
+    left: 10%;
+    top: -70px;
+}
+.rocky{
+    position: relative;
+    left: 50%;
+    bottom: 372px;
+}
+.circle{
+    width: 100px;
+    height: 100px;
+    background: #0f88b4;
+    border-radius: 50%;
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
